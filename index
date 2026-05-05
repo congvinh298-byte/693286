@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ Thống Quản Lý CTY</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; padding: 20px; background-color: #f4f4f9; }
+        .btn { 
+            display: block; width: 100%; padding: 20px; margin: 15px 0; 
+            font-size: 20px; font-weight: bold; color: white; 
+            border: none; border-radius: 10px; cursor: pointer; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .btn-banhang { background-color: #28a745; } /* Màu xanh lá */
+        .btn-nhaphang { background-color: #007bff; } /* Màu xanh dương */
+        .btn-suachua { background-color: #fd7e14; } /* Màu cam */
+        h2 { color: #333; }
+    </style>
+</head>
+<body>
+
+    <h2>HỆ THỐNG QUẢN LÝ</h2>
+    <p>Vui lòng chọn thao tác bên dưới:</p>
+
+    <button class="btn btn-banhang">🟢 XUẤT / BÁN HÀNG</button>
+    <button class="btn btn-nhaphang">🔵 NHẬP NGUỒN HÀNG</button>
+    <button class="btn btn-suachua">🟠 DỊCH VỤ SỬA CHỮA</button>
+
+</body>
+</html>
